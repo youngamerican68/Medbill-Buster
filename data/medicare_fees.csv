@@ -1,0 +1,105 @@
+code,description,allowed_amount
+99284,Emergency Department Visit Level 4,279.74
+99285,Emergency Department Visit Level 5,419.80
+99291,Critical Care First Hour,535.50
+99292,Critical Care Additional 30 Minutes,267.75
+70450,CT Scan Head without Contrast,347.89
+70460,CT Scan Head with Contrast,415.67
+70470,CT Scan Head without and with Contrast,483.45
+70486,CT Scan Face without Contrast,347.89
+70491,CT Scan Soft Tissue Neck without Contrast,347.89
+71045,Chest X-Ray Single View,44.26
+71046,Chest X-Ray 2 Views,58.34
+71047,Chest X-Ray 3 Views,72.43
+71048,Chest X-Ray 4 or More Views,86.51
+72040,Spine X-Ray Cervical 2-3 Views,58.34
+72050,Spine X-Ray Cervical Minimum 4 Views,86.51
+72070,Spine X-Ray Thoracic 2 Views,58.34
+72100,Spine X-Ray Lumbar-Sacral 2-3 Views,72.43
+72110,Spine X-Ray Lumbar-Sacral Minimum 4 Views,100.60
+73000,Clavicle X-Ray Complete,44.26
+73030,Shoulder X-Ray Complete,58.34
+73060,Humerus X-Ray Minimum 2 Views,58.34
+73070,Elbow X-Ray 2 Views,44.26
+73110,Wrist X-Ray Complete Minimum 3 Views,58.34
+73501,Hip X-Ray Unilateral 1 View,44.26
+73562,Knee X-Ray 3 Views,72.43
+73564,Knee X-Ray Complete 4 or More Views,86.51
+73600,Ankle X-Ray 2 Views,44.26
+73630,Foot X-Ray Complete Minimum 3 Views,58.34
+76700,Ultrasound Abdominal Complete,211.38
+76705,Ultrasound Abdominal Limited,140.92
+76770,Ultrasound Retroperitoneal Complete,281.53
+76775,Ultrasound Retroperitoneal Limited,187.69
+76801,Ultrasound Pregnant Uterus Real Time First Trimester Single,282.71
+76805,Ultrasound Pregnant Uterus Real Time After First Trimester Single,352.14
+76830,Ultrasound Transvaginal,211.38
+76856,Ultrasound Pelvic Complete,211.38
+76857,Ultrasound Pelvic Limited,140.92
+80047,Basic Metabolic Panel,13.72
+80048,Basic Metabolic Panel with Calcium,13.72
+80053,Comprehensive Metabolic Panel,16.46
+80061,Lipid Panel,23.60
+80069,Renal Function Panel,13.72
+82947,Glucose Blood Quantitative,9.13
+82962,Glucose Blood Test by Monitoring Device,9.13
+83036,Hemoglobin A1C Level,18.13
+84132,Potassium Serum,9.13
+84153,PSA Prostate Specific Antigen Total,40.34
+84295,Sodium Serum,9.13
+84443,TSH Thyroid Stimulating Hormone,42.90
+85025,Complete Blood Count with Differential,13.72
+85027,Complete Blood Count,10.31
+85610,Prothrombin Time PT,11.49
+85730,Partial Thromboplastin Time PTT,11.49
+86580,TB Skin Test Intradermal,18.13
+86900,Blood Type,11.49
+87070,Culture Bacterial Aerobic Isolate,19.31
+87077,Culture Bacterial Aerobic with Colony Count,19.31
+87081,Culture Bacterial Screening Only,14.90
+87086,Urine Culture and Colony Count,19.31
+87340,Hepatitis B Surface Antigen,23.60
+87390,HIV-1 Screening Test,42.90
+87426,Influenza Virus Detection,23.60
+87430,Strep Test Group A Enzyme Immunoassay,23.60
+87491,Chlamydia Amplified Probe,30.74
+87591,Neisseria Gonorrhoeae Amplified Probe,30.74
+87804,Flu Test Infectious Agent Detection by Immunoassay,23.60
+90471,Immunization Administration First Vaccine,25.96
+90472,Immunization Administration Each Additional Vaccine,18.13
+90660,Influenza Virus Vaccine,26.74
+90686,Influenza Virus Vaccine Quadrivalent Split Virus,26.74
+90715,Tdap Vaccine,42.90
+90732,Pneumococcal Vaccine,121.04
+90834,Psychotherapy 45 Minutes,113.28
+90837,Psychotherapy 60 Minutes,151.71
+93000,Electrocardiogram ECG Complete,22.42
+93005,Electrocardiogram ECG Tracing Only,16.46
+93306,Echocardiography Complete,281.53
+93350,Echocardiography Transthoracic Stress,352.14
+94010,Spirometry Complete,65.68
+94060,Bronchodilation Responsiveness Spirometry,102.96
+96372,Therapeutic Injection Subcutaneous or IM,26.74
+96374,Therapeutic Injection IV Push Single Drug,60.92
+96375,Therapeutic Injection IV Push Each Additional Drug,30.74
+96413,Chemotherapy Administration IV Infusion Up to 1 Hour,193.65
+96415,Chemotherapy Administration IV Infusion Each Additional Hour,89.25
+97110,Therapeutic Exercise,58.34
+97112,Neuromuscular Reeducation,58.34
+97140,Manual Therapy,58.34
+99202,Office Visit New Patient Level 2,93.23
+99203,Office Visit New Patient Level 3,149.05
+99204,Office Visit New Patient Level 4,224.57
+99205,Office Visit New Patient Level 5,299.10
+99211,Office Visit Established Patient Level 1,37.18
+99212,Office Visit Established Patient Level 2,74.37
+99213,Office Visit Established Patient Level 3,117.96
+99214,Office Visit Established Patient Level 4,178.43
+99215,Office Visit Established Patient Level 5,238.91
+99221,Initial Hospital Care Level 1,112.10
+99222,Initial Hospital Care Level 2,186.51
+99223,Initial Hospital Care Level 3,280.35
+99231,Subsequent Hospital Care Level 1,74.37
+99232,Subsequent Hospital Care Level 2,112.10
+99233,Subsequent Hospital Care Level 3,168.12
+99238,Hospital Discharge Day Management,112.10
